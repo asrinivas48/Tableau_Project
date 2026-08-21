@@ -1,0 +1,93 @@
+{
+  "title": "UPSC Prelims Complete Pack",
+  "folders": {
+    "pdfs": [
+      "01-prelims-overview.pdf",
+      "02-six-month-plan.pdf",
+      "03-working-professional-strategy.pdf",
+      "04-daily-weekly-schedule.pdf",
+      "05-booklist-and-resources.pdf",
+      "06-csat-strategy.pdf",
+      "07-subject-priority.pdf",
+      "08-mcq-and-mock-system.pdf",
+      "09-current-affairs-workflow.pdf",
+      "10-daily-audio-email-setup.pdf"
+    ],
+    "ppts": [
+      "01-prelims-overview.pptx",
+      "02-six-month-plan.pptx",
+      "03-working-professional-strategy.pptx",
+      "04-daily-weekly-schedule.pptx",
+      "05-booklist-and-resources.pptx",
+      "06-csat-strategy.pptx",
+      "07-subject-priority.pptx",
+      "08-mcq-and-mock-system.pptx",
+      "09-current-affairs-workflow.pptx",
+      "10-daily-audio-email-setup.pptx"
+    ],
+    "videos": [
+      "01-prelims-overview.mp4",
+      "02-six-month-plan.mp4",
+      "03-working-professional-strategy.mp4",
+      "04-daily-weekly-schedule.mp4",
+      "05-booklist-and-resources.mp4",
+      "06-csat-strategy.mp4",
+      "07-subject-priority.mp4",
+      "08-mcq-and-mock-system.mp4",
+      "09-current-affairs-workflow.mp4",
+      "10-daily-audio-email-setup.mp4"
+    ]
+  },
+  "modules": [
+    {
+      "slug": "01-prelims-overview",
+      "title": "UPSC Prelims Overview",
+      "subtitle": "What Prelims is and how to think about your first attempt"
+    },
+    {
+      "slug": "02-six-month-plan",
+      "title": "Six Month Prelims Plan",
+      "subtitle": "Month by month roadmap for Prelims only"
+    },
+    {
+      "slug": "03-working-professional-strategy",
+      "title": "Working Professional Strategy",
+      "subtitle": "Two remote jobs plus podcast style learning"
+    },
+    {
+      "slug": "04-daily-weekly-schedule",
+      "title": "Daily and Weekly Schedule",
+      "subtitle": "Practical timetable for busy aspirants"
+    },
+    {
+      "slug": "05-booklist-and-resources",
+      "title": "Book List and Resources",
+      "subtitle": "Minimum material list for Prelims only"
+    },
+    {
+      "slug": "06-csat-strategy",
+      "title": "CSAT Qualifying Strategy",
+      "subtitle": "Pass Paper 2 safely without wasting time"
+    },
+    {
+      "slug": "07-subject-priority",
+      "title": "Subject Priority for Prelims",
+      "subtitle": "What to study first when time is limited"
+    },
+    {
+      "slug": "08-mcq-and-mock-system",
+      "title": "MCQ and Mock Test System",
+      "subtitle": "How to convert knowledge into Prelims marks"
+    },
+    {
+      "slug": "09-current-affairs-workflow",
+      "title": "Current Affairs Workflow",
+      "subtitle": "Daily, weekly, and monthly CA system for Prelims"
+    },
+    {
+      "slug": "10-daily-audio-email-setup",
+      "title": "Daily Audio Email Setup",
+      "subtitle": "Automated Prelims current affairs audio every morning"
+    }
+  ]
+}
