@@ -1,0 +1,7 @@
+output/
+.venv/
+.env
+__pycache__/
+*.pyc
+*.mp3
+*.log
