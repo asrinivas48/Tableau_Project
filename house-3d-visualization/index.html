@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Krishna Griha — 3D Indian Home Concept</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <small>3D home concept</small>
+        <strong>Krishna Griha</strong>
+      </div>
+      <nav>
+        <a href="#gallery">Rooms</a>
+        <a href="#statues">Krishna postures</a>
+        <a href="#walkthrough">Walkthrough</a>
+      </nav>
+    </header>
+
+    <section
+      class="hero"
+      style="background-image: url('images/house-exterior-3d-krishna.png')"
+    >
+      <div class="hero-copy">
+        <p class="kicker">Indian villa · marble · teak · bhakti</p>
+        <h1>A house that feels like Vrindavan.</h1>
+        <p class="lead">
+          Photorealistic 3D looks of a contemporary Indian home — cream stone,
+          jaali, marigold gardens — with Krishna murtis and leela postures in
+          every room: foyer, living, mandir, courtyard, dining, bedrooms, and
+          the rooftop.
+        </p>
+        <div class="actions">
+          <a class="btn" href="#walkthrough">Enter 3D walkthrough</a>
+          <a class="btn ghost" href="#gallery">View room renders</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="section-head">
+        <h2>Room-by-room 3D looks</h2>
+        <p>
+          Click any image to enlarge. The brochure file did not come through with
+          this request, so this is a full contemporary Indian villa concept you
+          can match against the brochure later.
+        </p>
+      </div>
+      <div class="gallery">
+        <figure
+          class="card wide"
+          style="background-image: url('images/house-isometric-3d-cutaway.png')"
+          data-full="images/house-isometric-3d-cutaway.png"
+        >
+          <figcaption>
+            <h3>Whole-house 3D cutaway</h3>
+            <p>Isometric dollhouse view of both floors, courtyard, and garden.</p>
+          </figcaption>
+        </figure>
+        <figure
+          class="card"
+          style="background-image: url('images/house-exterior-3d-krishna.png')"
+          data-full="images/house-exterior-3d-krishna.png"
+        >
+          <figcaption>
+            <h3>Facade at dusk</h3>
+            <p>Marble Venugopala, dancing bronze Krishna, tulsi, peacock gate.</p>
+          </figcaption>
+        </figure>
+        <figure
+          class="card"
+          style="background-image: url('images/foyer-krishna-entrance.png')"
+          data-full="images/foyer-krishna-entrance.png"
+        >
+          <figcaption>
+            <h3>Grand foyer</h3>
+            <p>Kadamba-tree Krishna, lotus-peacock floor, peacock-rail stairs.</p>
+          </figcaption>
+        </figure>
+        <figure
+          class="card"
+          style="background-image: url('images/living-room-indian-krishna.png')"
+          data-full="images/living-room-indian-krishna.png"
+        >
+          <figcaption>
+            <h3>Living room</h3>
+            <p>Tribhanga flute Krishna, Natavar bronze, Gopala mural, Bal Gopal.</p>
+          </figcaption>
+        </figure>
+        <figure
+          class="card"
+          style="background-image: url('images/pooja-room-krishna-mandir.png')"
+          data-full="images/pooja-room-krishna-mandir.png"
+        >
+          <figcaption>
+            <h3>Pooja mandir</h3>
+            <p>Venugopala, Radha-Krishna, Bal Gopal, Kaliya Mardan, Gopala.</p>
+          </figcaption>
+        </figure>
+        <figure
+          class="card"
+          style="background-image: url('images/courtyard-krishna-fountain.png')"
+          data-full="images/courtyard-krishna-fountain.png"
+        >
+          <figcaption>
+            <h3>Courtyard</h3>
+            <p>Govardhan fountain, colonnade lamps, jhula, tulsi, jaali.</p>
+          </figcaption>
+        </figure>
+        <figure
+          class="card"
+          style="background-image: url('images/dining-room-krishna-niches.png')"
+          data-full="images/dining-room-krishna-niches.png"
+        >
+          <figcaption>
+            <h3>Dining room</h3>
+            <p>Teak table, brass thalis, wall niches of Krishna leelas.</p>
+          </figcaption>
+        </figure>
+        <figure
+          class="card"
+          style="background-image: url('images/master-bedroom-radha-krishna.png')"
+          data-full="images/master-bedroom-radha-krishna.png"
+        >
+          <figcaption>
+            <h3>Master bedroom</h3>
+            <p>Radha-Krishna mural, Bal Gopal, flute lamp, jharokha seating.</p>
+          </figcaption>
+        </figure>
+        <figure
+          class="card"
+          style="background-image: url('images/family-lounge-krishna-leelas.png')"
+          data-full="images/family-lounge-krishna-leelas.png"
+        >
+          <figcaption>
+            <h3>Family lounge</h3>
+            <p>Pichwai walls and many small Krishna postures on the shelves.</p>
+          </figcaption>
+        </figure>
+        <figure
+          class="card"
+          style="background-image: url('images/rooftop-terrace-gopala.png')"
+          data-full="images/rooftop-terrace-gopala.png"
+        >
+          <figcaption>
+            <h3>Rooftop terrace</h3>
+            <p>Gopala with cows, Kaliya Mardan, silk jhula, twilight diyas.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="statues">
+      <div class="section-head">
+        <h2>Krishna postures, placed everywhere</h2>
+        <p>
+          A home-temple language: marble for stillness, bronze for dance, brass
+          for everyday bhakti. Same iconography repeats from the gate to the
+          terrace so the house feels like one story.
+        </p>
+      </div>
+      <div class="statue-grid">
+        <article class="statue">
+          <span>Garden &amp; foyer</span>
+          <h3>Venugopala</h3>
+          <p>Flute in tribhanga under a kadamba tree. The first darshan as you arrive.</p>
+        </article>
+        <article class="statue">
+          <span>Living &amp; stairs</span>
+          <h3>Natavar</h3>
+          <p>Dancing Krishna in bronze — ankle bells, raised hand, movement in still rooms.</p>
+        </article>
+        <article class="statue">
+          <span>Mandir &amp; bedroom</span>
+          <h3>Bal Gopal / Makhan Chor</h3>
+          <p>Baby Krishna with butter — intimacy for the shrine and the nightstand.</p>
+        </article>
+        <article class="statue">
+          <span>Courtyard fountain</span>
+          <h3>Govardhan Giridhari</h3>
+          <p>Krishna lifting the hill, water around the base — protection at the heart of the house.</p>
+        </article>
+        <article class="statue">
+          <span>Mandir &amp; terrace</span>
+          <h3>Kaliya Mardan</h3>
+          <p>Dance on the serpent — a fierce, graceful bronze for corners that need energy.</p>
+        </article>
+        <article class="statue">
+          <span>Lounge, mural, roof</span>
+          <h3>Gopala &amp; Radha-Krishna</h3>
+          <p>Cows, Vrindavan groves, and the pair together — paintings where statues would crowd.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="walkthrough">
+      <div class="section-head" style="padding: 4.5rem 6vw 1rem">
+        <h2>Walk the house in 3D</h2>
+        <p>
+          Click Enter house, then look around with the mouse and move with WASD.
+          You start on the garden path facing the facade, then walk into the
+          foyer, living room, dining, courtyard, pooja, and lounge. Each space
+          has Krishna murtis and the photorealistic room views on the walls.
+        </p>
+      </div>
+      <div id="canvas-wrap">
+        <button class="btn" id="enter-btn" type="button">Enter house</button>
+        <div class="hud">
+          <div class="hud-top">
+            <div class="room-chip" id="room-chip">Garden path</div>
+          </div>
+          <div class="hud-bottom">
+            <div class="hint" id="hint">Click Enter house to walk through</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Concept interiors in Indian temple-luxury style for a new home. If you
+      share the brochure again (plan, elevation, or photos), the rooms can be
+      rebuilt to match that exact house.
+    </footer>
+
+    <div class="lightbox" id="lightbox">
+      <button class="btn ghost" type="button" id="close-lightbox">Close</button>
+      <img alt="Enlarged room render" />
+    </div>
+
+    <script>
+      const box = document.getElementById("lightbox");
+      const img = box.querySelector("img");
+      document.querySelectorAll(".card").forEach((card) => {
+        card.addEventListener("click", () => {
+          img.src = card.dataset.full;
+          box.classList.add("open");
+        });
+      });
+      document.getElementById("close-lightbox").onclick = () => box.classList.remove("open");
+      box.addEventListener("click", (e) => {
+        if (e.target === box) box.classList.remove("open");
+      });
+    </script>
+    <script type="module" src="js/walkthrough.js"></script>
+  </body>
+</html>
